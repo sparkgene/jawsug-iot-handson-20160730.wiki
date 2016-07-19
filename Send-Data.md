@@ -46,23 +46,23 @@ AWS IoTのログはCloudWatch Logsに保存されます。
 
 マネージメントコンソールからCloudWatchを選択します。
 
-![cloudwatch-01.JPG](images/send-data/cloudwatch-01.png)
+![cloudwatch-01.JPG](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/send-data/cloudwatch-01.png)
 
 Logsを選択
 
-![cloudwatch-02.JPG](images/send-data/cloudwatch-02.png)
+![cloudwatch-02.JPG](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/send-data/cloudwatch-02.png)
 
 ロググループから` AWSIotLogs` を選択
 
-![cloudwatch-03.JPG](images/send-data/cloudwatch-03.png)
+![cloudwatch-03.JPG](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/send-data/cloudwatch-03.png)
 
 Thing名のロググループはDevice Shadowのログが出力されます。Thingから送信されるデータやRuleの操作のログは、証明書の名前でログストリーム作成されるので、そちらの方を選択します。
 
-![cloudwatch-04.JPG](images/send-data/cloudwatch-04.png)
+![cloudwatch-04.JPG](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/send-data/cloudwatch-04.png)
 
 出力されるログ
 
-![cloudwatch-05.JPG](images/send-data/cloudwatch-05.png)
+![cloudwatch-05.JPG](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/send-data/cloudwatch-05.png)
 
 ## DynamoDBを確認
 
@@ -70,21 +70,21 @@ Thing名のロググループはDevice Shadowのログが出力されます。Th
 
 AWSのマネージメントコンソールからDynamoDBを選択します。
 
-![dynamodb-01.JPG](images/send-data/dynamodb-01.png)
+![dynamodb-01.JPG](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/send-data/dynamodb-01.png)
 
 `Tables`をクリック
 
-![dynamodb-02.JPG](images/send-data/dynamodb-02.png)
+![dynamodb-02.JPG](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/send-data/dynamodb-02.png)
 
 `iot-handson-data`をクリックします。
 
-![dynamodb-03.JPG](images/send-data/dynamodb-03.png)
+![dynamodb-03.JPG](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/send-data/dynamodb-03.png)
 
 `Items`タグを選択し、データをクリックすると詳細が表示されます。
 
-![dynamodb-04.JPG](images/send-data/dynamodb-04.png)
+![dynamodb-04.JPG](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/send-data/dynamodb-04.png)
 
-![dynamodb-05.JPG](images/send-data/dynamodb-05.png)
+![dynamodb-05.JPG](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/send-data/dynamodb-05.png)
 
 ---
 

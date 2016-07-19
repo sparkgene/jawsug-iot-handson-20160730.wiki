@@ -10,26 +10,26 @@ https://01.org/android-ia/downloads/intel-platform-flash-tool-lite
 
 https://software.intel.com/en-us/iot/hardware/edison/downloads
 
-![edison firm](images/edison-setup/Device-02.png)
+![edison firm](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/edison-setup/Device-02.png)
 
 ダウンロードしたらzipを解凍します。
 
 ## Platform Flash Tool Liteを実行
 
-![app](images/edison-setup/Device-01.png)
+![app](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/edison-setup/Device-01.png)
 
 起動したら`Browse`ボタンで先ほどダウンロードして解凍したEdisonのOSを選択します。
 ディレクトリ内の`FlashEdison.json`を選ぶ。
 
-![app](images/edison-setup/Device-02-2.png)
+![app](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/edison-setup/Device-02-2.png)
 
 Configurationのドロップダウンは自分の環境を選択してください。
 
-![app](images/edison-setup/Device-03-1.png)
+![app](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/edison-setup/Device-03-1.png)
 
 ### Edisonを接続
 
-![app](images/edison-setup/Device-03.png)
+![app](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/edison-setup/Device-03.png)
 
 スイッチをしたに切り替え、USBを`J16`に接続します。接続するとデバイスが認識され表示されます。
 
@@ -39,13 +39,13 @@ Configurationのドロップダウンは自分の環境を選択してくださ�
 
 完了するとインジケータが100%になります。
 
-![app](images/edison-setup/Device-04.png)
+![app](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/edison-setup/Device-04.png)
 
 ## シリアルコンソールの接続
 
 もう一つのUSBを接続します。
 
-![app](images/edison-setup/Device-04-1.png)
+![app](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/edison-setup/Device-04-1.png)
 
 ターミナルソフトで、認識されたか確認します。
 
@@ -60,7 +60,7 @@ screen /dev/tty.usbserial-A502P41O 115200
 ```
 エンターを押すとなにも表示されませんが、再度エンターキーを押すとプロンプトが表示されるので、`root` ユーザーで入ります。
 
-![app](images/edison-setup/Device-05.png)
+![app](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/edison-setup/Device-05.png)
 
 ## Edisonの初期設定
 

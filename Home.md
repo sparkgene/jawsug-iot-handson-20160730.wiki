@@ -6,7 +6,7 @@
 
 ### センサーデータのビジュアライズ
 
-![home-01.png](images/home-01.png)
+![home-01.png](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/home-01.png)
 
 Intel Edisonを使ってセンサーから取得したデータを`IoT.kyoto VIS`を利用してビジュアライズする。
 
@@ -19,6 +19,8 @@ Intel Edisonを使ってセンサーから取得したデータを`IoT.kyoto VIS
 - [センサーの接続](Sensor-Setup)
 - [データの送信](Send-Data)
 - [IoT.Kyotoのアカウント作成〜DynamoDB連携](iot-kyoto)
+
+---
 
 ### IoT ボタンを作ってみよう
 

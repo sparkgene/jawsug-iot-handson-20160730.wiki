@@ -4,14 +4,14 @@ AWS IoT側のセットアップが終わりましたので、EdisonをIoTボタ�
 
 Groveに含まれているボタンのモジュールを利用します。
 
-![iotbtndata-03.JPG](images/iotbtndata/iotbtndata-03.JPG)
+![iotbtndata-03.JPG](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/iotbtndata/iotbtndata-03.JPG)
 
 ## ボタンを付ける
 
 Edisonの電源を一度切ります。
 電源外したら、`A3`コネクタに押しボタンスイッチをつなげます。
 
-![iotbtndata-04.JPG](images/iotbtndata/iotbtndata-04.JPG)
+![iotbtndata-04.JPG](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/iotbtndata/iotbtndata-04.JPG)
 
 ## プログラムを実行する
 
@@ -27,11 +27,11 @@ node iot_button.js
 
 メールを受け付けるかの確認メールが先ほどLamdaファンクションで指定したメールアドレス宛に送られるので、メール本文に含まれている `Confirm subscription` のリンクをクリックして許可します。
 
-![iotbtndata-01.png](images/iotbtndata/iotbtndata-01.png)
+![iotbtndata-01.png](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/iotbtndata/iotbtndata-01.png)
 
 もう一度ボタンを押すと、ボタンを押したことを通知するメールが届きます。
 
-![iotbtndata-02.png](images/iotbtndata/iotbtndata-02.png)
+![iotbtndata-02.png](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/iotbtndata/iotbtndata-02.png)
 
 ---
 
