@@ -6,7 +6,7 @@ AWS IoTのセットアップ時に作成した証明書をEdisonの中に置き�
 
 ### 秘密鍵
 
-ダウンロードした `235e72de22-private.pem.key` をエディタで開いて中身をコピーして、Edison内に貼り付けます。
+ダウンロードした `hogehoge-private.pem.key` をエディタで開いて中身をコピーして、Edison内に貼り付けます。
 （先ほどのソースがあるディレクトリで作業します）
 
 ```
@@ -15,7 +15,7 @@ vi certs/private.key
 
 ### 証明書
 
-ダウンロードした `235e72de22-certificate.pem.crt` をエディタで開いて中身をコピーして、Edison内に貼り付けます
+ダウンロードした `hogehoge-certificate.pem.crt` をエディタで開いて中身をコピーして、Edison内に貼り付けます
 ```
 vi certs/cert.crt
 ```

@@ -1,9 +1,11 @@
 # センサーのセットアップ
-今回利用するのはGrove Starter kit for Arduinoです。
 
-この中からハンズオンで利用するセンサーは以下のものとなります。
+EdisonにアダプターとUSBがつながっている場合、一度外して電源を落としてください。
 
-EdisonにUSBがつながっている場合、一度外して電源を落としてください。
+今回利用するセンサーははGrove Starter kit for Arduinoに含まれているものです。
+
+ハンズオンで利用するセンサーは以下のものとなります。
+
 
 ### 温度センサー
 
@@ -33,19 +35,17 @@ Edisonにのせる前に作業しましょう。
 
 ## Edisonに拡張ボードを載せます。
 
-これぐらい隙間が開くけど、これで大丈夫です。
+センサーをすべて接続したら、Edisonに拡張ボードを載せます。押し込んでもコネクター部分はこれぐらい隙間が開きますが、これで大丈夫です。
 
 ![sensor-05.png](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/sensors/sensor-05.png)
 
-配線は完了です。
+以上で、配線は完了です。
 
 ![sensor-06.JPG](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/sensors/sensor-06.JPG)
 
 ## 動作確認
 
-外してあったUSBを繋ぎ直してください
-
-![sensor-07.JPG](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/sensors/sensor-07.JPG)
+外したアダプターを繋ぎ直してください。
 
 SSHでEdisonに接続します。
 

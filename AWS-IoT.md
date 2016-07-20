@@ -23,15 +23,21 @@ Thingが作成されると`View thing`ボタンが表示されるのでクリッ
 
 ![Thing作成](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/aws-iot/aws-iot-21.png)
 
+
+
 ### 証明書とPolicyの作成
 
 `Connect a device` ボタンをクリックして、Thingと実際のデバイスを関連付ける設定を行います。
 
 ![Thing作成](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/aws-iot/aws-iot-03.png)
 
+---
+
 `NodeJS`にチェックを付け、`Generate certificate and policy`ボタンをクリックします。
 
 ![Thing作成](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/aws-iot/aws-iot-04.png)
+
+---
 
 3つの証明書が生成されるので、忘れずにダウンロードします。
 この画面を閉じると証明書以外はダウンロードできなくなるため、もしダウンロードし忘れた場合は、証明書を作成し直します。
@@ -39,15 +45,21 @@ Thingが作成されると`View thing`ボタンが表示されるのでクリッ
 ダウンロードしたら、`Confirm & start connecting`をクリックして、
 ![Thing作成](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/aws-iot/aws-iot-05.png)
 
+---
+
 `Return to Thing Detail`をクリックします。
 
 ![Thing作成](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/aws-iot/aws-iot-06.png)
+
+
 
 ### Ruleの作成
 
 先ほど作成したThingを選択し、`Create a rule`をクリックします。
 
 ![Thing作成](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/aws-iot/aws-iot-07.png)
+
+---
 
 以下の入力項目に設定します。
 
@@ -60,19 +72,27 @@ Thingが作成されると`View thing`ボタンが表示されるのでクリッ
 
 ![Thing作成](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/aws-iot/aws-iot-08.png)
 
+---
+
 アクションを選びます。
 
 今回はDynamoDBにデータを保存するので、`DynamoDB`を選びます。
 
 ![Thing作成](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/aws-iot/aws-iot-09.png)
 
+---
+
 `DynamoDB`を選択すると、どのテーブルを利用するかドロップダウンが表示されますが、新規でテーブルを用意するので `Create a new resource`
 
 ![Thing作成](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/aws-iot/aws-iot-10.png)
 
+---
+
 DynamoDBの画面が開くので、`Create Table`をクリックします。
 
 ![Thing作成](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/aws-iot/aws-iot-11.png)
+
+---
 
 テーブルの構造を設定します。
 
@@ -85,6 +105,8 @@ DynamoDBの画面が開くので、`Create Table`をクリックします。
 |Add sort key|チェックする|
 |(sort key)|timestamp|
 
+---
+
 `Use default settings`はチェックをつけたままにします。
 
 ![Thing作成](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/aws-iot/aws-iot-16.png)
@@ -94,9 +116,13 @@ DynamoDBの画面が開くので、`Create Table`をクリックします。
 
 ![Thing作成](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/aws-iot/aws-iot-13.png)
 
+---
+
 AWS IoTの画面に戻って再表示ボタンをクリックすると、作成したテーブルがドロップダウンに表示されるので、選択します。
 
 ![Thing作成](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/aws-iot/aws-iot-13-1.png)
+
+---
 
 DynamoDBとRuleの関連付けを行う入力項目が表示されるので、入力してきます。
 
@@ -120,6 +146,8 @@ Role nameは`Createa new role`をクリックすると新しいウィンドウ�
 Policy Documentを見ると`iot-handson-data`テーブルに対して`PutItem`する権限が付与されるのが確認できます。
 `Allow`ボタンをクリックすると、元の画面に作成したRoleが選択状態となります。
 
+---
+
 ![Thing作成](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/aws-iot/aws-iot-17.png)
 
 `Add Action`をクリックして、作成したアクションを追加します。
@@ -127,6 +155,8 @@ Policy Documentを見ると`iot-handson-data`テーブルに対して`PutItem`�
 ![Thing作成](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/aws-iot/aws-iot-18.png)
 
 `DynamoDB Action`が追加されたので、`Create`をクリックします。
+
+---
 
 Resourceの所に作成したRuleとPolicyが表示されます。
 

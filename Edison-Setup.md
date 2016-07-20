@@ -1,11 +1,5 @@
 # Intel Edisonのセットアップ
 
-## Flash Toolをインストール
-
-https://01.org/android-ia/downloads/intel-platform-flash-tool-lite
-
-環境に合わせて必要なインストーラーをダウンロードして、インストールしてください。
-
 ## Edison Firmのダウンロード
 
 https://software.intel.com/en-us/iot/hardware/edison/downloads
@@ -14,7 +8,13 @@ https://software.intel.com/en-us/iot/hardware/edison/downloads
 
 ダウンロードしたらzipを解凍します。
 
-## Platform Flash Tool Liteを実行
+## Flash Toolをインストール
+
+https://01.org/android-ia/downloads/intel-platform-flash-tool-lite
+
+環境に合わせて必要なインストーラーをダウンロードして、インストールしてください。
+
+### Platform Flash Tool Liteを実行
 
 ![app](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/edison-setup/Device-01.png)
 
@@ -33,9 +33,9 @@ Configurationのドロップダウンは自分の環境を選択してくださ�
 
 スイッチをしたに切り替え、USBを`J16`に接続します。接続するとデバイスが認識され表示されます。
 
-### Firmを焼く
+### Firmをアップデート
 
-`Start to Flash`ボタンをクリックするとOSをEdisonへ焼き始めます。
+`Start to Flash`ボタンをクリックするとOSをEdisonへ書き込み始めます。
 
 完了するとインジケータが100%になります。
 
