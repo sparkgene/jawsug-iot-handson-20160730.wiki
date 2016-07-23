@@ -1,66 +1,48 @@
 # Intel Edisonのセットアップ
 
-## Edison Firmのダウンロード
+## Windowsの事前準備
 
-https://software.intel.com/en-us/iot/hardware/edison/downloads
+[Windows Setup](windows-setup)
 
-![edison firm](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/edison-setup/Device-02.png)
 
-ダウンロードしたらzipを解凍します。
+## Edisonを接続
 
-## Flash Toolをインストール
+![Device-10.png](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/edison-setup/Device-10.png)
 
-https://01.org/android-ia/downloads/intel-platform-flash-tool-lite
+### ポートの確認
 
-環境に合わせて必要なインストーラーをダウンロードして、インストールしてください。
-
-### Platform Flash Tool Liteを実行
-
-![app](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/edison-setup/Device-01.png)
-
-起動したら`Browse`ボタンで先ほどダウンロードして解凍したEdisonのOSを選択します。
-ディレクトリ内の`FlashEdison.json`を選ぶ。
-
-![app](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/edison-setup/Device-02-2.png)
-
-Configurationのドロップダウンは自分の環境を選択してください。
-
-![app](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/edison-setup/Device-03-1.png)
-
-### Edisonを接続
-
-![app](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/edison-setup/Device-03.png)
-
-スイッチをしたに切り替え、USBを`J16`に接続します。接続するとデバイスが認識され表示されます。
-
-### Firmをアップデート
-
-`Start to Flash`ボタンをクリックするとOSをEdisonへ書き込み始めます。
-
-完了するとインジケータが100%になります。
-
-![app](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/edison-setup/Device-04.png)
-
-## シリアルコンソールの接続
-
-もう一つのUSBを接続します。
-
-![app](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/edison-setup/Device-04-1.png)
-
-ターミナルソフトで、認識されたか確認します。
+#### MacでUSBポートを確認
 
 ```
 ls /dev/tty.usbserial
 ```
 Edisonが認識されてると、上記まで入力してTabキーを押すと`/dev/tty.usbserial-A502P41O`のように補完されます。
 
-最終的に以下のようにscreenコマンドで接続します。
+#### WindowsでUSBポートを確認
+
+デバイスマネージャーで `Ports`に存在する `USB Serial Port(COM7)` を調べます。（この例では COM7がポートです）
+
+### Edisonに接続
+
+|設定|値|
+|--|--|
+|Port|上記で調べた値|
+|Baud Rate|115200|
+|Data Bits|8|
+|Stop Bits|1|
+|Parity|none|
+
+Macの場合は、調べた情報を元に、ターミナルから以下のコマンドで接続します。
+
 ```
 screen /dev/tty.usbserial-A502P41O 115200
 ```
+
+＊ Windowsの場合は利用しているターミナルソフトを設定してつなぎます。
+
 エンターを押すとなにも表示されませんが、再度エンターキーを押すとプロンプトが表示されるので、`root` ユーザーで入ります。
 
-![app](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/edison-setup/Device-05.png)
+![Device-05.png](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/edison-setup/Device-05.png)
 
 ## Edisonの初期設定
 
