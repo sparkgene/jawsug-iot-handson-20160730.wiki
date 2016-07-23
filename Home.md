@@ -22,6 +22,14 @@ Intel Edisonを使ってセンサーから取得したデータを`IoT.kyoto VIS
 
 ---
 
+### Device shadowを試す
+
+#### 手順
+
+- [Device shadowの設定](iot-hadow)
+
+---
+
 ### IoT ボタンを作ってみよう
 
 Edisonを使ってIoTボタンを自作します。

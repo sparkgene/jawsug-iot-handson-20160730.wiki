@@ -142,4 +142,4 @@ LambdaファンクションのTriggerタブを確認すると、Ruleが追加さ
 
 ---
 
-[Home](Home)　　[IoT ボタンを実行する](iot-button-setup)
+[Home](Home)
