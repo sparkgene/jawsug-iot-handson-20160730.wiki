@@ -6,6 +6,10 @@
 - [データの送信](Send-Data)
 - [IoT.Kyotoのアカウント作成〜DynamoDB連携](iot-kyoto)
 
+## Device shadow
+
+- [Device shadowの設定](iot-shadow)
+
 ## IoT button
 
 - [IoT ボタンのの設定](iot-button)

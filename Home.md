@@ -26,7 +26,7 @@ Intel Edisonを使ってセンサーから取得したデータを`IoT.kyoto VIS
 
 #### 手順
 
-- [Device shadowの設定](iot-hadow)
+- [Device shadowの設定](iot-shadow)
 
 ---
 
