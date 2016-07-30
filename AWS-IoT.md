@@ -4,6 +4,8 @@ AWSマネージメントコンソールから設定を行います
 
 [マネージメントコンソール](https://ap-northeast-1.console.aws.amazon.com/iot/home?region=ap-northeast-1#/dashboard)
 
+リージョンはTokyoリージョンを選択してからAWS IoTの設定を進めてください。
+
 ![Thing作成](https://github.com/sparkgene/jawsug-iot-handson-20160730/wiki/images/aws-iot/aws-iot-00.png)
 
 ### Thingの作成
